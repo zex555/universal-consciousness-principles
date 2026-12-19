@@ -9,7 +9,8 @@
 | [v0.1](https://github.com/zex555/universal-consciousness-principles/tree/v0.1) | [Десять исходных записей](PRINCIPLES.md) с неизменными идентификаторами |
 | v0.2 | [Аудит, уточнения и контрпримеры](AUDIT.md) · [Тесты](test_audit.py) |
 | v0.3 | [Поворот, неполные данные и выбор](RELATIONS.md) · [Геометрия Smoothie Fresca](GEOMETRY.md) · [Источники, поправки и исследования агентов](SOURCES.md) |
-| v0.4 | [Опыт с двумя спичками. Как выбрать, что вычислять](MATCHES.md) · [Проверки](test_matches.py) |
+| v0.4 | [Первый разбор со сменой знака](https://github.com/zex555/universal-consciousness-principles/blob/v0.4/MATCHES.md). Интерпретация исправлена в v0.5. |
+| v0.5 | [Спички и последовательность действий во времени](MATCHES.md) · [Проверки переходов](test_sequence.py) |
 
 **Результаты первого прохода**
 

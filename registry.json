@@ -1,5 +1,5 @@
 {
-  "version": "0.4",
+  "version": "0.5",
   "sources": "SOURCES.md",
   "principles": [
     {
@@ -18,6 +18,9 @@
           "RELATIONS.md"
         ],
         "0.4": [
+          "MATCHES.md"
+        ],
+        "0.5": [
           "MATCHES.md"
         ]
       },
@@ -95,6 +98,9 @@
         ],
         "0.4": [
           "MATCHES.md"
+        ],
+        "0.5": [
+          "MATCHES.md"
         ]
       },
       "test": "test_audit.Principles.test_005"
@@ -115,6 +121,9 @@
           "RELATIONS.md"
         ],
         "0.4": [
+          "MATCHES.md"
+        ],
+        "0.5": [
           "MATCHES.md"
         ]
       },
@@ -146,6 +155,9 @@
         ],
         "0.2": [
           "AUDIT.md"
+        ],
+        "0.5": [
+          "MATCHES.md"
         ]
       },
       "test": "test_audit.Principles.test_008"
@@ -168,6 +180,9 @@
         ],
         "0.4": [
           "MATCHES.md"
+        ],
+        "0.5": [
+          "MATCHES.md"
         ]
       },
       "test": "test_audit.Principles.test_009"
@@ -187,5 +202,13 @@
       },
       "test": "test_audit.Principles.test_010"
     }
-  ]
+  ],
+  "revision_notes": {
+    "0.5": {
+      "supersedes": "v0.4/MATCHES.md",
+      "current": "MATCHES.md",
+      "test": "test_sequence.Sequence",
+      "reason": "Вторая единица задаёт число предметов, с которыми выполняется действие."
+    }
+  }
 }
