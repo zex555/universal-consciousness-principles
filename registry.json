@@ -1,5 +1,5 @@
 {
-  "version": "0.5",
+  "version": "0.6",
   "sources": "SOURCES.md",
   "principles": [
     {
@@ -22,6 +22,9 @@
         ],
         "0.5": [
           "MATCHES.md"
+        ],
+        "0.6": [
+          "REVIEW.md"
         ]
       },
       "test": "test_audit.Principles.test_001"
@@ -41,6 +44,9 @@
         "0.3": [
           "RELATIONS.md",
           "GEOMETRY.md"
+        ],
+        "0.6": [
+          "REVIEW.md"
         ]
       },
       "test": "test_audit.Principles.test_002"
@@ -59,6 +65,9 @@
         ],
         "0.3": [
           "RELATIONS.md"
+        ],
+        "0.6": [
+          "REVIEW.md"
         ]
       },
       "test": "test_audit.Principles.test_003"
@@ -183,6 +192,9 @@
         ],
         "0.5": [
           "MATCHES.md"
+        ],
+        "0.6": [
+          "REVIEW.md"
         ]
       },
       "test": "test_audit.Principles.test_009"
@@ -209,6 +221,11 @@
       "current": "MATCHES.md",
       "test": "test_sequence.Sequence",
       "reason": "Вторая единица задаёт число предметов, с которыми выполняется действие."
+    },
+    "0.6": {
+      "current": "REVIEW.md",
+      "test": "test_review",
+      "reason": "Проверены выпуклость склейки из 42 треугольников, плоские построения, целочисленный минимум и достаточность выборки."
     }
   }
 }
