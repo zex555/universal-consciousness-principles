@@ -1,0 +1,179 @@
+{
+  "version": "0.3",
+  "sources": "SOURCES.md",
+  "principles": [
+    {
+      "id": "UP-001",
+      "name": "Проекция",
+      "status": "Доказано",
+      "scope": "проекция вдоль оси z",
+      "versions": {
+        "0.1": [
+          "PRINCIPLES.md"
+        ],
+        "0.2": [
+          "AUDIT.md"
+        ],
+        "0.3": [
+          "RELATIONS.md"
+        ]
+      },
+      "test": "test_audit.Principles.test_001"
+    },
+    {
+      "id": "UP-002",
+      "name": "Симметрия",
+      "status": "Доказано",
+      "scope": "групповые действия и конкретные построения",
+      "versions": {
+        "0.1": [
+          "PRINCIPLES.md"
+        ],
+        "0.2": [
+          "AUDIT.md"
+        ],
+        "0.3": [
+          "RELATIONS.md",
+          "GEOMETRY.md"
+        ]
+      },
+      "test": "test_audit.Principles.test_002"
+    },
+    {
+      "id": "UP-003",
+      "name": "Выбор при заданной цели",
+      "status": "Формализовано",
+      "scope": "модель выбора при фиксированной цели",
+      "versions": {
+        "0.1": [
+          "PRINCIPLES.md"
+        ],
+        "0.2": [
+          "AUDIT.md"
+        ],
+        "0.3": [
+          "RELATIONS.md"
+        ]
+      },
+      "test": "test_audit.Principles.test_003"
+    },
+    {
+      "id": "UP-004",
+      "name": "Расширение допустимого множества",
+      "status": "Доказано",
+      "scope": "одна функция стоимости",
+      "versions": {
+        "0.1": [
+          "PRINCIPLES.md"
+        ],
+        "0.2": [
+          "AUDIT.md"
+        ],
+        "0.3": [
+          "RELATIONS.md"
+        ]
+      },
+      "test": "test_audit.Principles.test_004"
+    },
+    {
+      "id": "UP-005",
+      "name": "Проницательность и переход",
+      "status": "Гипотеза",
+      "scope": "интерпретация проницательности, критерий единого выбора доказан отдельно",
+      "versions": {
+        "0.1": [
+          "PRINCIPLES.md"
+        ],
+        "0.2": [
+          "AUDIT.md"
+        ],
+        "0.3": [
+          "RELATIONS.md"
+        ]
+      },
+      "test": "test_audit.Principles.test_005"
+    },
+    {
+      "id": "UP-006",
+      "name": "Ум и интеллект",
+      "status": "Гипотеза",
+      "scope": "функциональное разделение",
+      "versions": {
+        "0.1": [
+          "PRINCIPLES.md"
+        ],
+        "0.2": [
+          "AUDIT.md"
+        ],
+        "0.3": [
+          "RELATIONS.md"
+        ]
+      },
+      "test": "test_audit.Principles.test_006"
+    },
+    {
+      "id": "UP-007",
+      "name": "Координаты и форма",
+      "status": "Доказано",
+      "scope": "смена координат и условие совмещения, аналогия требует уточнения",
+      "versions": {
+        "0.1": [
+          "PRINCIPLES.md"
+        ],
+        "0.2": [
+          "AUDIT.md"
+        ]
+      },
+      "test": "test_audit.Principles.test_007"
+    },
+    {
+      "id": "UP-008",
+      "name": "Накопительное уточнение",
+      "status": "Формализовано",
+      "scope": "регламент пересмотра",
+      "versions": {
+        "0.1": [
+          "PRINCIPLES.md"
+        ],
+        "0.2": [
+          "AUDIT.md"
+        ]
+      },
+      "test": "test_audit.Principles.test_008"
+    },
+    {
+      "id": "UP-009",
+      "name": "Точное равенство",
+      "status": "Доказано",
+      "scope": "равенство функций на заданной области",
+      "versions": {
+        "0.1": [
+          "PRINCIPLES.md"
+        ],
+        "0.2": [
+          "AUDIT.md"
+        ],
+        "0.3": [
+          "RELATIONS.md",
+          "GEOMETRY.md"
+        ]
+      },
+      "test": "test_audit.Principles.test_009"
+    },
+    {
+      "id": "UP-010",
+      "name": "Смена победителя и правил",
+      "status": "Формализовано",
+      "scope": "критерий сохранения механизма",
+      "versions": {
+        "0.1": [
+          "PRINCIPLES.md"
+        ],
+        "0.2": [
+          "AUDIT.md"
+        ]
+      },
+      "test": "test_audit.Principles.test_010"
+    }
+  ]
+}
