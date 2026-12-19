@@ -1,5 +1,5 @@
 {
-  "version": "0.3",
+  "version": "0.4",
   "sources": "SOURCES.md",
   "principles": [
     {
@@ -16,6 +16,9 @@
         ],
         "0.3": [
           "RELATIONS.md"
+        ],
+        "0.4": [
+          "MATCHES.md"
         ]
       },
       "test": "test_audit.Principles.test_001"
@@ -89,6 +92,9 @@
         ],
         "0.3": [
           "RELATIONS.md"
+        ],
+        "0.4": [
+          "MATCHES.md"
         ]
       },
       "test": "test_audit.Principles.test_005"
@@ -107,6 +113,9 @@
         ],
         "0.3": [
           "RELATIONS.md"
+        ],
+        "0.4": [
+          "MATCHES.md"
         ]
       },
       "test": "test_audit.Principles.test_006"
@@ -156,6 +165,9 @@
         "0.3": [
           "RELATIONS.md",
           "GEOMETRY.md"
+        ],
+        "0.4": [
+          "MATCHES.md"
         ]
       },
       "test": "test_audit.Principles.test_009"
