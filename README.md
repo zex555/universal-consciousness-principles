@@ -4,6 +4,10 @@
 
 Математический реестр исследовательских гипотез. [Задача №1](https://github.com/zex555/universal-consciousness-principles/issues/1) остаётся открытой.
 
+**[Скачать интерактивную модель тессеракта](https://github.com/zex555/universal-consciousness-principles/raw/refs/heads/main/Tesseract.html)** · [Файл на GitHub](Tesseract.html)
+
+Откройте скачанный HTML в браузере. Поворачивайте модель мышью и переключайте слои, чтобы увидеть семикубный крест, внешний куб и восемь золотых линий.
+
 | Версия | Что читать |
 | --- | --- |
 | [v0.1](https://github.com/zex555/universal-consciousness-principles/tree/v0.1) | [Десять исходных записей](PRINCIPLES.md) с неизменными идентификаторами |
